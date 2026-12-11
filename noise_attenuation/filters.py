@@ -14,7 +14,7 @@ Implements classical and modern noise suppression algorithms:
   - Adaptive subtraction
 
 Author: Senior Geophysicist
-License: MIT
+License: Proprietary. See LICENSE.
 """
 
 import numpy as np
